@@ -14,7 +14,7 @@ In the modern Minecraft era, with Fabric's community effort, modders have begun 
 
 You can find a comprehensive list of OptiFine alternatives here: https://lambdaurora.dev/optifine_alternatives/
 
-If all youre looking for is performance, we recommend:
+If all you're looking for is performance, we recommend:
 - [Sodium](https://modrinth.com/mod/sodium) - General performance improvements
 - [Starlight](https://modrinth.com/mod/starlight) - Light engine performance improvements
 - [ForceCloseLoadingScreen](https://modrinth.com/mod/forcecloseworldloadingscreen) - Faster world load times
