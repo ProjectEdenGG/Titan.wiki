@@ -32,6 +32,8 @@ The staff team also often use the following mods to implement some of OptiFine's
 - [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Dynamic lighting
 
 And lastly, some other mods we recommend:
+- [InGameAccountSwitcher](https://modrinth.com/mod/in-game-account-switcher) - Switch between and log back into accounts without quitting the game (fixes "invalid session")
+    - Remember that alt accounts are not allowed on Project Eden
+- [LightOverlay](https://modrinth.com/mod/light-overlay) - Visualize where mobs can spawn
 - [ModMenu](https://modrinth.com/mod/modmenu) - Configuration screens for mods
 - [WorldEditCUI](https://www.curseforge.com/minecraft/mc-mods/worldeditcui-fabric) - Visualize your WorldEdit selection
-- [LightOverlay](https://modrinth.com/mod/light-overlay) - Visualize where mobs can spawn
