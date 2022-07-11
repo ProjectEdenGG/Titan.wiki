@@ -25,6 +25,7 @@ The staff team also often use the following mods to implement some of OptiFine's
 - [CameraUtils](https://modrinth.com/mod/camera-utils) - Zooming & alternative third person camera angles
 - [Continuity](https://modrinth.com/mod/continuity) - Connected textures
     - Requires [Indium](https://modrinth.com/mod/indium) when used with Sodium
+    - Remember to enable the Continuity resource packs
 - [Iris](https://modrinth.com/mod/iris) - Shaders
 - [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) - Dynamic lighting
 
